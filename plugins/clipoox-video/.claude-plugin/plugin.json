@@ -1,8 +1,8 @@
 {
   "name": "clipoox-video",
   "displayName": "Clipoox Video",
-  "version": "1.0.0",
-  "description": "Edit video like a pro editor from Claude Code: ffmpeg workflow with self-checks, the Clipoox Timeline over MCP, and a setup check for the free open-source tools.",
+  "version": "1.1.0",
+  "description": "Edit video like a pro editor from Claude Code: ffmpeg workflow with self-checks, the Clipoox Timeline over MCP, a setup check for the free open-source tools, and a second-brain skill that reads the client's Obsidian / Markdown notes (brand, audience, channels, video requests) and writes results back.",
   "author": {
     "name": "Clipoox",
     "url": "https://clipoox.com"
@@ -16,7 +16,9 @@
     "ffmpeg",
     "captions",
     "clipoox",
-    "timeline"
+    "timeline",
+    "obsidian",
+    "second-brain"
   ],
   "privacyPolicyUrl": "https://clipoox.com/chinh-sach-bao-mat"
 }

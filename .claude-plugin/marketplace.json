@@ -6,9 +6,9 @@
     {
       "name": "clipoox-video",
       "source": "./plugins/clipoox-video",
-      "description": "Edit video like a pro editor: plan the cut, cut, captions, music, colour, export and self-check with ffmpeg — plus the Clipoox Timeline (clipoox.com/mcp) and a /clipoox-video:setup check for the tools.",
+      "description": "Edit video like a pro editor: plan the cut, cut, captions, music, colour, export and self-check with ffmpeg — plus the Clipoox Timeline (clipoox.com/mcp) a /clipoox-video:setup check for the tools, and /clipoox-video:brain, which reads the client's Obsidian / Markdown notes (brand, audience, channels, video requests) and edits to match.",
       "category": "video",
-      "tags": ["video", "editing", "ffmpeg", "captions", "clipoox"]
+      "tags": ["video", "editing", "ffmpeg", "captions", "clipoox", "obsidian", "second-brain"]
     },
     {
       "name": "video-use",
