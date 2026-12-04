@@ -34,6 +34,8 @@ Mixed fps or resolution → normalise every segment to one target (step 4). Phon
 ffmpeg applies it automatically when re-encoding.
 
 ### 2. Brief (ask once, only what is missing)
+If the user keeps notes about their business (an Obsidian vault or a notes folder with a `Clipoox/` folder, or
+they mention their notes / brand guide), read them first with the `brain` skill: most answers below are there.
 - Platform and shape: TikTok/Reels/Shorts **9:16 1080×1920**, YouTube **16:9 1920×1080**, feed **1:1 1080×1080**.
 - Target length, tone (energetic / calm / cinematic), must-keep moments, call to action.
 - Captions on or off; brand font and colour; music (the user's own file, or none).
