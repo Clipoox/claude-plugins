@@ -1,8 +1,8 @@
 {
   "name": "clipoox-video",
   "displayName": "Clipoox Video",
-  "version": "1.1.0",
-  "description": "Edit video like a pro editor from Claude Code: ffmpeg workflow with self-checks, the Clipoox Timeline over MCP, a setup check for the free open-source tools, and a second-brain skill that reads the client's Obsidian / Markdown notes (brand, audience, channels, video requests) and writes results back.",
+  "version": "1.2.0",
+  "description": "Edit video like a pro editor from Claude Code: ffmpeg workflow with self-checks, the Clipoox Timeline over MCP, a setup check for the free open-source tools, and a second-brain skill that reads the client's Obsidian / Markdown notes (brand, audience, channels, video requests) and writes results back, and an animation skill that turns one idea into an anime / cartoon / stylised-3D shot with Kling 4.5 on Clipoox (start frame first, animator-style prompt, price confirmed before every render).",
   "author": {
     "name": "Clipoox",
     "url": "https://clipoox.com"
@@ -18,7 +18,10 @@
     "clipoox",
     "timeline",
     "obsidian",
-    "second-brain"
+    "second-brain",
+    "animation",
+    "anime",
+    "kling"
   ],
   "privacyPolicyUrl": "https://clipoox.com/chinh-sach-bao-mat"
 }
